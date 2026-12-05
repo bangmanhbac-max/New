@@ -1,0 +1,226 @@
+﻿identity_id,image,face_detected,own_d1,own_d2_impostor,margin_own,best_gallery_match,best_distance,second_distance,decision,accepted,misidentified,onnx_embed_ms,full_frame_ms,note
+BS01,BS01_0001.jpg,True,0.014475,0.229281,0.214806,BS01,0.014475,0.229281,green,True,False,13.535,31.407,"quality gate: move closer (face is 78px, need 80px)"
+BS01,BS01_0002.jpg,True,0.045269,0.228329,0.18306,BS01,0.045269,0.228329,green,True,False,10.465,27.508,ok
+BS01,BS01_0003.jpg,True,0.09319,0.24701,0.15382,BS01,0.09319,0.24701,green,True,False,9.915,21.681,ok
+BS01,BS01_0004.jpg,True,0.085296,0.24667,0.161375,BS01,0.085296,0.24667,green,True,False,11.178,25.308,ok
+BS01,BS01_0005.jpg,True,0.078767,0.218855,0.140088,BS01,0.078767,0.218855,green,True,False,15.321,34.421,ok
+BS01,BS01_0006.jpg,True,0.081487,0.214412,0.132925,BS01,0.081487,0.214412,green,True,False,12.819,35.932,ok
+BS01,BS01_0007.jpg,True,0.3978,0.501558,0.103758,BS01,0.3978,0.501558,red,False,False,13.533,40.322,"quality gate: move closer (face is 70px, need 80px)"
+BS01,BS01_0008.jpg,True,0.182886,0.281723,0.098837,BS01,0.182886,0.281723,red,False,False,15.416,34.289,"quality gate: move closer (face is 75px, need 80px)"
+BS01,BS01_0009.jpg,True,0.067382,0.26349,0.196108,BS01,0.067382,0.26349,green,True,False,13.173,29.915,ok
+BS01,BS01_0010.jpg,True,0.147029,0.317259,0.170229,BS01,0.147029,0.317259,green,True,False,12.018,38.287,ok
+BS01,BS01_0011.jpg,True,0.125118,0.275443,0.150324,BS01,0.125118,0.275443,green,True,False,33.905,54.637,ok
+BS01,BS01_0012.jpg,True,0.12546,0.257021,0.131561,BS01,0.12546,0.257021,green,True,False,13.998,35.214,ok
+BS01,BS01_0013.jpg,True,0.061445,0.206189,0.144744,BS01,0.061445,0.206189,green,True,False,14.103,36.609,"quality gate: move closer (face is 77px, need 80px)"
+BS01,BS01_0014.jpg,True,0.016807,0.21041,0.193603,BS01,0.016807,0.21041,green,True,False,10.481,28.731,"quality gate: move closer (face is 77px, need 80px)"
+BS01,BS01_0016.jpg,True,0.015856,0.220515,0.204659,BS01,0.015856,0.220515,green,True,False,13.197,32.004,"quality gate: move closer (face is 77px, need 80px)"
+BS01,BS01_0017.jpg,True,0.066145,0.255759,0.189614,BS01,0.066145,0.255759,green,True,False,10.195,25.612,quality gate: too dark (brightness 30 < 40)
+BS01,BS01_0018.jpg,True,0.051167,0.230817,0.17965,BS01,0.051167,0.230817,green,True,False,10.533,23.311,quality gate: image is blurry (sharpness 99 < 100); too dark (brightness 27 < 40)
+BS01,BS01_0019.jpg,True,0.06282,0.26608,0.20326,BS01,0.06282,0.26608,green,True,False,10.45,25.937,"quality gate: too dark (brightness 29 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0020.jpg,True,0.06932,0.242835,0.173515,BS01,0.06932,0.242835,green,True,False,11.227,29.725,"quality gate: too dark (brightness 29 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0021.jpg,True,0.054599,0.241779,0.18718,BS01,0.054599,0.241779,green,True,False,10.803,27.936,quality gate: too dark (brightness 29 < 40)
+BS01,BS01_0022.jpg,True,0.062387,0.222493,0.160106,BS01,0.062387,0.222493,green,True,False,11.196,28.476,quality gate: too dark (brightness 30 < 40)
+BS01,BS01_0023.jpg,True,0.106916,0.245202,0.138286,BS01,0.106916,0.245202,green,True,False,12.526,29.614,quality gate: too dark (brightness 31 < 40)
+BS01,BS01_0024.jpg,True,0.199122,0.290474,0.091352,BS01,0.199122,0.290474,red,False,False,10.171,24.526,quality gate: too dark (brightness 18 < 40)
+BS01,BS01_0025.jpg,True,0.076185,0.303492,0.227307,BS01,0.076185,0.303492,green,True,False,12.837,30.669,quality gate: too dark (brightness 28 < 40)
+BS01,BS01_0026.jpg,True,0.439156,0.551811,0.112655,BS01,0.439156,0.551811,red,False,False,10.855,29.691,"quality gate: too dark (brightness 14 < 40); look straight ahead (pitch +26°, limit ±25°)"
+BS01,BS01_0027.jpg,True,0.330821,0.412545,0.081723,BS01,0.330821,0.412545,red,False,False,11.669,26.884,"quality gate: too dark (brightness 21 < 40); look straight ahead (pitch +28°, limit ±25°)"
+BS01,BS01_0028.jpg,True,0.133663,0.337805,0.204142,BS01,0.133663,0.337805,green,True,False,11.199,26.617,quality gate: too dark (brightness 25 < 40)
+BS01,BS01_0029.jpg,True,0.046892,0.279275,0.232383,BS01,0.046892,0.279275,green,True,False,9.735,23.159,"quality gate: too dark (brightness 31 < 40); move closer (face is 76px, need 80px)"
+BS01,BS01_0031.jpg,True,0.052732,0.227356,0.174624,BS01,0.052732,0.227356,green,True,False,10.586,25.333,"quality gate: too dark (brightness 33 < 40); move closer (face is 76px, need 80px)"
+BS01,BS01_0032.jpg,True,0.05323,0.235223,0.181993,BS01,0.05323,0.235223,green,True,False,9.473,23.014,"quality gate: too dark (brightness 32 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0033.jpg,True,0.05984,0.266937,0.207097,BS01,0.05984,0.266937,green,True,False,9.48,22.907,"quality gate: too dark (brightness 31 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0034.jpg,True,0.067613,0.258224,0.190611,BS01,0.067613,0.258224,green,True,False,10.967,24.686,"quality gate: too dark (brightness 32 < 40); move closer (face is 76px, need 80px)"
+BS01,BS01_0035.jpg,True,0.080815,0.234204,0.153389,BS01,0.080815,0.234204,green,True,False,9.909,24.883,quality gate: too dark (brightness 39 < 40)
+BS01,BS01_0036.jpg,True,0.203086,0.364372,0.161286,BS01,0.203086,0.364372,green,True,False,10.333,24.053,"quality gate: too dark (brightness 32 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0037.jpg,True,0.232546,0.364073,0.131527,BS01,0.232546,0.364073,green,True,False,9.463,27.28,quality gate: too dark (brightness 34 < 40)
+BS01,BS01_0038.jpg,True,0.281529,0.397381,0.115852,BS01,0.281529,0.397381,green,True,False,10.024,24.094,quality gate: image is blurry (sharpness 96 < 100)
+BS01,BS01_0039.jpg,True,0.205387,0.352736,0.147349,BS01,0.205387,0.352736,green,True,False,11.195,26.412,"quality gate: look straight ahead (yaw -28°, limit ±25°)"
+BS01,BS01_0040.jpg,True,0.169169,0.304616,0.135446,BS01,0.169169,0.304616,green,True,False,9.229,25.542,"quality gate: too dark (brightness 40 < 40); look straight ahead (yaw -30°, limit ±25°)"
+BS01,BS01_0041.jpg,True,0.165363,0.196403,0.03104,BS01,0.165363,0.196403,red,False,False,18.96,34.189,quality gate: too dark (brightness 39 < 40)
+BS01,BS01_0042.jpg,True,0.094706,0.277474,0.182768,BS01,0.094706,0.277474,green,True,False,15.404,33.337,"quality gate: too dark (brightness 30 < 40); move closer (face is 75px, need 80px)"
+BS01,BS01_0043.jpg,True,0.090224,0.258534,0.16831,BS01,0.090224,0.258534,green,True,False,10.976,26.773,quality gate: too dark (brightness 28 < 40)
+BS01,BS01_0044.jpg,True,0.074335,0.256246,0.181911,BS01,0.074335,0.256246,green,True,False,13.184,26.76,"quality gate: too dark (brightness 29 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0046.jpg,True,0.039982,0.24164,0.201658,BS01,0.039982,0.24164,green,True,False,10.54,26.215,"quality gate: too dark (brightness 33 < 40); move closer (face is 76px, need 80px)"
+BS01,BS01_0047.jpg,True,0.073634,0.236815,0.163181,BS01,0.073634,0.236815,green,True,False,10.245,24.005,"quality gate: too dark (brightness 33 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0048.jpg,True,0.043707,0.231658,0.187952,BS01,0.043707,0.231658,green,True,False,9.941,25.337,"quality gate: too dark (brightness 33 < 40); move closer (face is 79px, need 80px)"
+BS01,BS01_0049.jpg,True,0.082356,0.247389,0.165033,BS01,0.082356,0.247389,green,True,False,9.835,25.685,quality gate: too dark (brightness 31 < 40)
+BS01,BS01_0050.jpg,True,0.074001,0.2481,0.174099,BS01,0.074001,0.2481,green,True,False,10.165,23.94,"quality gate: too dark (brightness 34 < 40); move closer (face is 76px, need 80px)"
+BS01,BS01_0051.jpg,True,0.101202,0.270532,0.16933,BS01,0.101202,0.270532,green,True,False,9.747,25.15,"quality gate: image is blurry (sharpness 88 < 100); too dark (brightness 35 < 40); move closer (face is 72px, need 80px)"
+BS01,BS01_0052.jpg,True,0.087713,0.279135,0.191422,BS01,0.087713,0.279135,green,True,False,9.748,21.341,"quality gate: too dark (brightness 34 < 40); move closer (face is 74px, need 80px)"
+BS01,BS01_0053.jpg,True,0.096915,0.272418,0.175503,BS01,0.096915,0.272418,green,True,False,11.992,26.289,quality gate: too dark (brightness 31 < 40)
+BS01,BS01_0054.jpg,True,0.091183,0.274837,0.183654,BS01,0.091183,0.274837,green,True,False,10.488,22.678,"quality gate: image is blurry (sharpness 98 < 100); too dark (brightness 32 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0055.jpg,True,0.099083,0.253174,0.154091,BS01,0.099083,0.253174,green,True,False,8.335,20.847,"quality gate: too dark (brightness 32 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0056.jpg,True,0.058966,0.241963,0.182996,BS01,0.058966,0.241963,green,True,False,10.903,24.421,"quality gate: too dark (brightness 32 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0057.jpg,True,0.070077,0.227556,0.15748,BS01,0.070077,0.227556,green,True,False,8.892,24.437,"quality gate: too dark (brightness 32 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0058.jpg,True,0.084628,0.257172,0.172544,BS01,0.084628,0.257172,green,True,False,9.764,23.829,"quality gate: image is blurry (sharpness 95 < 100); too dark (brightness 31 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0059.jpg,True,0.04363,0.250683,0.207053,BS01,0.04363,0.250683,green,True,False,11.05,25.556,quality gate: too dark (brightness 29 < 40)
+BS01,BS01_0061.jpg,True,0.074094,0.233057,0.158963,BS01,0.074094,0.233057,green,True,False,9.606,23.903,"quality gate: too dark (brightness 30 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0062.jpg,True,0.043736,0.235271,0.191536,BS01,0.043736,0.235271,green,True,False,10.331,23.135,"quality gate: too dark (brightness 31 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0063.jpg,True,0.076337,0.231432,0.155095,BS01,0.076337,0.231432,green,True,False,10.846,27.255,quality gate: image is blurry (sharpness 86 < 100); too dark (brightness 29 < 40)
+BS01,BS01_0064.jpg,True,0.06488,0.270335,0.205456,BS01,0.06488,0.270335,green,True,False,9.084,22.3,"quality gate: too dark (brightness 31 < 40); move closer (face is 78px, need 80px)"
+BS01,BS01_0065.jpg,True,0.077293,0.220051,0.142758,BS01,0.077293,0.220051,green,True,False,13.893,28.188,"quality gate: too dark (brightness 30 < 40); move closer (face is 75px, need 80px)"
+BS01,BS01_0066.jpg,True,0.073506,0.254082,0.180577,BS01,0.073506,0.254082,green,True,False,9.484,25.815,"quality gate: too dark (brightness 32 < 40); move closer (face is 74px, need 80px)"
+BS01,BS01_0067.jpg,True,0.054292,0.208941,0.154649,BS01,0.054292,0.208941,green,True,False,18.149,33.96,"quality gate: too dark (brightness 35 < 40); move closer (face is 73px, need 80px)"
+BS01,BS01_0068.jpg,True,0.077559,0.236685,0.159126,BS01,0.077559,0.236685,green,True,False,10.215,30.48,"quality gate: too dark (brightness 33 < 40); move closer (face is 79px, need 80px)"
+BS01,BS01_0069.jpg,True,0.108081,0.201662,0.09358,BS01,0.108081,0.201662,red,False,False,14.506,33.111,"quality gate: too dark (brightness 35 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0070.jpg,True,0.086079,0.220918,0.134839,BS01,0.086079,0.220918,green,True,False,11.453,27.152,"quality gate: too dark (brightness 34 < 40); move closer (face is 77px, need 80px)"
+BS01,BS01_0071.jpg,True,0.08137,0.2811,0.199731,BS01,0.08137,0.2811,green,True,False,13.473,33.801,"quality gate: too dark (brightness 34 < 40); move closer (face is 73px, need 80px)"
+BS01,BS01_0072.jpg,True,0.088993,0.202001,0.113008,BS01,0.088993,0.202001,green,True,False,10.494,29.338,"quality gate: image is blurry (sharpness 88 < 100); too dark (brightness 32 < 40); move closer (face is 79px, need 80px)"
+BS01,BS01_0073.jpg,True,0.199089,0.260882,0.061793,BS01,0.199089,0.260882,red,False,False,9.54,23.162,ok
+BS01,BS01_0074.jpg,True,0.201807,0.268623,0.066816,BS01,0.201807,0.268623,red,False,False,11.589,25.113,"quality gate: move closer (face is 79px, need 80px)"
+BS01,BS01_0075.jpg,True,0.194157,0.238464,0.044307,BS01,0.194157,0.238464,red,False,False,9.6,22.934,"quality gate: move closer (face is 79px, need 80px)"
+BS01,BS01_0076.jpg,True,0.106567,0.2221,0.115533,BS01,0.106567,0.2221,green,True,False,10.231,23.537,"quality gate: move closer (face is 79px, need 80px)"
+BS01,BS01_0077.jpg,True,0.125868,0.204592,0.078725,BS01,0.125868,0.204592,red,False,False,8.527,27.801,"quality gate: move closer (face is 74px, need 80px)"
+BS01,BS01_0078.jpg,True,0.120835,0.217208,0.096373,BS01,0.120835,0.217208,red,False,False,10.496,23.845,"quality gate: move closer (face is 78px, need 80px)"
+BS01,BS01_0079.jpg,True,0.115367,0.211067,0.0957,BS01,0.115367,0.211067,red,False,False,10.32,26.09,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0001.jpg,True,0.037634,0.92361,0.885976,BS02,0.037634,0.92361,green,True,False,11.115,25.246,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0002.jpg,True,0.075243,0.917524,0.842281,BS02,0.075243,0.917524,green,True,False,18.02,32.92,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0003.jpg,True,0.176595,0.925459,0.748864,BS02,0.176595,0.925459,green,True,False,10.397,44.883,"quality gate: move closer (face is 76px, need 80px); look straight ahead (yaw +30°, limit ±25°)"
+BS02,BS02_0004.jpg,True,0.202043,0.939041,0.736999,BS02,0.202043,0.939041,green,True,False,10.695,37.09,"quality gate: move closer (face is 78px, need 80px); look straight ahead (yaw +29°, limit ±25°)"
+BS02,BS02_0005.jpg,True,0.12969,0.952567,0.822877,BS02,0.12969,0.952567,green,True,False,9.882,37.188,ok
+BS02,BS02_0006.jpg,True,0.149195,0.912377,0.763182,BS02,0.149195,0.912377,green,True,False,9.815,37.698,ok
+BS02,BS02_0007.jpg,True,0.220692,0.942977,0.722285,BS02,0.220692,0.942977,green,True,False,9.409,41.306,ok
+BS02,BS02_0008.jpg,True,0.282743,0.916286,0.633544,BS02,0.282743,0.916286,green,True,False,10.138,26.633,"quality gate: look straight ahead (yaw -33°, limit ±25°)"
+BS02,BS02_0009.jpg,True,0.30517,0.900749,0.595579,BS02,0.30517,0.900749,green,True,False,10.457,27.739,"quality gate: look straight ahead (yaw -33°, limit ±25°)"
+BS02,BS02_0010.jpg,True,0.324196,0.889232,0.565036,BS02,0.324196,0.889232,green,True,False,11.659,24.624,"quality gate: look straight ahead (yaw -31°, limit ±25°)"
+BS02,BS02_0011.jpg,True,0.192321,0.938522,0.746201,BS02,0.192321,0.938522,green,True,False,10.204,25.121,ok
+BS02,BS02_0012.jpg,True,0.178268,0.942926,0.764658,BS02,0.178268,0.942926,green,True,False,8.377,23.117,ok
+BS02,BS02_0013.jpg,True,0.234666,0.885921,0.651255,BS02,0.234666,0.885921,green,True,False,10.507,25.771,ok
+BS02,BS02_0014.jpg,True,0.124835,0.989179,0.864344,BS02,0.124835,0.989179,green,True,False,9.31,22.532,ok
+BS02,BS02_0016.jpg,True,0.097659,0.934514,0.836855,BS02,0.097659,0.934514,green,True,False,11.814,24.804,"quality gate: look straight ahead (yaw +31°, limit ±25°)"
+BS02,BS02_0017.jpg,True,0.269969,0.894414,0.624445,BS02,0.269969,0.894414,green,True,False,9.816,25.441,ok
+BS02,BS02_0018.jpg,True,0.254835,0.843241,0.588406,BS02,0.254835,0.843241,green,True,False,8.111,21.937,ok
+BS02,BS02_0019.jpg,True,0.245023,0.843688,0.598666,BS02,0.245023,0.843688,green,True,False,8.681,20.71,ok
+BS02,BS02_0020.jpg,True,0.244632,0.887813,0.643181,BS02,0.244632,0.887813,green,True,False,10.591,25.491,ok
+BS02,BS02_0021.jpg,True,0.210623,0.907526,0.696903,BS02,0.210623,0.907526,green,True,False,9.106,22.506,"quality gate: look straight ahead (yaw -26°, limit ±25°)"
+BS02,BS02_0022.jpg,True,0.190262,0.905943,0.71568,BS02,0.190262,0.905943,green,True,False,9.381,21.064,ok
+BS02,BS02_0023.jpg,True,0.086179,0.90009,0.813911,BS02,0.086179,0.90009,green,True,False,10.025,24.092,ok
+BS02,BS02_0024.jpg,True,0.065765,0.941527,0.875762,BS02,0.065765,0.941527,green,True,False,10.13,23.193,ok
+BS02,BS02_0025.jpg,True,0.133094,0.941771,0.808677,BS02,0.133094,0.941771,green,True,False,11.884,25.693,ok
+BS02,BS02_0026.jpg,True,0.136831,0.936343,0.799512,BS02,0.136831,0.936343,green,True,False,9.271,22.509,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0027.jpg,True,0.227183,0.894185,0.667002,BS02,0.227183,0.894185,green,True,False,10.509,23.862,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0028.jpg,True,0.116148,0.915942,0.799794,BS02,0.116148,0.915942,green,True,False,9.693,24.572,"quality gate: move closer (face is 74px, need 80px)"
+BS02,BS02_0029.jpg,True,0.132284,0.917387,0.785102,BS02,0.132284,0.917387,green,True,False,10.69,28.721,"quality gate: move closer (face is 75px, need 80px)"
+BS02,BS02_0031.jpg,True,0.19707,0.885121,0.688051,BS02,0.19707,0.885121,green,True,False,10.135,23.98,"quality gate: look straight ahead (yaw +31°, limit ±25°)"
+BS02,BS02_0032.jpg,True,0.193338,0.89874,0.705402,BS02,0.193338,0.89874,green,True,False,9.695,22.998,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw +30°, limit ±25°)"
+BS02,BS02_0033.jpg,True,0.192264,0.880534,0.68827,BS02,0.192264,0.880534,green,True,False,11.858,28.707,"quality gate: look straight ahead (yaw +29°, limit ±25°)"
+BS02,BS02_0034.jpg,True,0.138186,0.921513,0.783326,BS02,0.138186,0.921513,green,True,False,10.2,26.692,ok
+BS02,BS02_0035.jpg,True,0.273589,0.908994,0.635405,BS02,0.273589,0.908994,green,True,False,11.882,31.672,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0036.jpg,True,0.263491,0.905429,0.641938,BS02,0.263491,0.905429,green,True,False,14.681,32.197,"quality gate: move closer (face is 77px, need 80px)"
+BS02,BS02_0037.jpg,True,0.14025,0.893739,0.753489,BS02,0.14025,0.893739,green,True,False,11.362,28.817,ok
+BS02,BS02_0038.jpg,True,0.195298,0.880824,0.685525,BS02,0.195298,0.880824,green,True,False,10.511,25.659,ok
+BS02,BS02_0039.jpg,True,0.125676,0.9046,0.778925,BS02,0.125676,0.9046,green,True,False,9.656,26.196,ok
+BS02,BS02_0040.jpg,True,0.136232,0.894986,0.758754,BS02,0.136232,0.894986,green,True,False,14.08,33.291,ok
+BS02,BS02_0041.jpg,True,0.092933,0.901098,0.808165,BS02,0.092933,0.901098,green,True,False,11.545,26.613,ok
+BS02,BS02_0042.jpg,True,0.070738,0.929682,0.858944,BS02,0.070738,0.929682,green,True,False,10.829,27.223,"quality gate: move closer (face is 77px, need 80px)"
+BS02,BS02_0043.jpg,True,0.071562,0.932409,0.860847,BS02,0.071562,0.932409,green,True,False,12.981,27.034,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0044.jpg,True,0.056225,0.925325,0.8691,BS02,0.056225,0.925325,green,True,False,10.743,26.351,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0046.jpg,True,0.100264,0.863441,0.763177,BS02,0.100264,0.863441,green,True,False,12.268,29.532,ok
+BS02,BS02_0047.jpg,True,0.119975,0.89372,0.773745,BS02,0.119975,0.89372,green,True,False,9.877,30.31,ok
+BS02,BS02_0048.jpg,True,0.122212,0.935724,0.813512,BS02,0.122212,0.935724,green,True,False,11.152,26.646,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0049.jpg,True,0.249404,0.859991,0.610587,BS02,0.249404,0.859991,green,True,False,16.064,31.946,ok
+BS02,BS02_0050.jpg,True,0.247175,0.877431,0.630256,BS02,0.247175,0.877431,green,True,False,9.889,24.471,ok
+BS02,BS02_0051.jpg,True,0.106269,0.927227,0.820958,BS02,0.106269,0.927227,green,True,False,13.496,28.104,ok
+BS02,BS02_0052.jpg,True,0.257226,0.937948,0.680721,BS02,0.257226,0.937948,green,True,False,11.049,26.709,"quality gate: look straight ahead (yaw +31°, limit ±25°)"
+BS02,BS02_0053.jpg,True,0.252078,0.946444,0.694365,BS02,0.252078,0.946444,green,True,False,9.577,24.9,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw +32°, limit ±25°)"
+BS02,BS02_0054.jpg,True,0.081858,0.967118,0.88526,BS02,0.081858,0.967118,green,True,False,11.053,26.08,"quality gate: move closer (face is 77px, need 80px)"
+BS02,BS02_0055.jpg,True,0.073451,0.947666,0.874215,BS02,0.073451,0.947666,green,True,False,9.519,24.397,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0056.jpg,True,0.075984,0.939861,0.863877,BS02,0.075984,0.939861,green,True,False,11.747,26.015,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0057.jpg,True,0.182316,0.944451,0.762135,BS02,0.182316,0.944451,green,True,False,11.019,26.958,ok
+BS02,BS02_0058.jpg,True,0.114911,0.917555,0.802644,BS02,0.114911,0.917555,green,True,False,9.983,23.825,ok
+BS02,BS02_0059.jpg,True,0.111879,0.936409,0.82453,BS02,0.111879,0.936409,green,True,False,10.571,25.817,"quality gate: move closer (face is 77px, need 80px)"
+BS02,BS02_0061.jpg,True,0.254873,0.910845,0.655971,BS02,0.254873,0.910845,green,True,False,10.17,28.042,"quality gate: move closer (face is 76px, need 80px)"
+BS02,BS02_0062.jpg,True,0.987767,0.924431,-0.063336,BS01,0.924431,0.931928,gray,False,False,14.813,29.968,ok
+BS02,BS02_0063.jpg,True,0.249738,0.90453,0.654793,BS02,0.249738,0.90453,green,True,False,10.637,26.663,"quality gate: move closer (face is 76px, need 80px)"
+BS02,BS02_0064.jpg,True,0.082792,0.929737,0.846944,BS02,0.082792,0.929737,green,True,False,10.478,26.457,"quality gate: move closer (face is 77px, need 80px)"
+BS02,BS02_0065.jpg,True,0.088758,0.917198,0.82844,BS02,0.088758,0.917198,green,True,False,10.134,25.723,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0066.jpg,True,0.092066,0.923562,0.831496,BS02,0.092066,0.923562,green,True,False,9.391,23.925,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0067.jpg,True,0.102525,0.927084,0.824559,BS02,0.102525,0.927084,green,True,False,13.131,28.878,"quality gate: move closer (face is 78px, need 80px)"
+BS02,BS02_0068.jpg,True,0.097729,0.924795,0.827066,BS02,0.097729,0.924795,green,True,False,12.46,30.391,"quality gate: move closer (face is 76px, need 80px)"
+BS02,BS02_0069.jpg,True,0.107662,0.952955,0.845292,BS02,0.107662,0.952955,green,True,False,13.985,37.775,"quality gate: move closer (face is 76px, need 80px)"
+BS02,BS02_0070.jpg,True,0.144882,0.98541,0.840528,BS02,0.144882,0.98541,green,True,False,10.652,28.835,ok
+BS02,BS02_0071.jpg,True,0.136859,0.977003,0.840144,BS02,0.136859,0.977003,green,True,False,15.157,33.189,ok
+BS02,BS02_0072.jpg,True,0.165174,0.948799,0.783625,BS02,0.165174,0.948799,green,True,False,10.381,31.014,ok
+BS02,BS02_0073.jpg,True,0.149105,0.972357,0.823252,BS02,0.149105,0.972357,green,True,False,11.048,24.216,ok
+BS02,BS02_0074.jpg,True,0.146612,0.97635,0.829738,BS02,0.146612,0.97635,green,True,False,10.219,25.144,"quality gate: move closer (face is 79px, need 80px)"
+BS02,BS02_0075.jpg,True,0.156274,0.985666,0.829392,BS02,0.156274,0.985666,green,True,False,9.97,22.162,ok
+BS02,BS02_0076.jpg,True,0.148796,0.950131,0.801335,BS02,0.148796,0.950131,green,True,False,12.041,27.221,ok
+BS02,BS02_0077.jpg,True,0.280914,0.923973,0.643059,BS02,0.280914,0.923973,green,True,False,9.106,26.335,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw +31°, limit ±25°)"
+BS02,BS02_0078.jpg,True,0.31977,0.945068,0.625298,BS02,0.31977,0.945068,green,True,False,14.434,30.616,"quality gate: look straight ahead (yaw +35°, limit ±25°)"
+BS02,BS02_0079.jpg,True,0.290308,0.947212,0.656904,BS02,0.290308,0.947212,green,True,False,11.402,28.787,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw +33°, limit ±25°)"
+BS03,BS03_0001.jpg,True,0.137574,0.849218,0.711644,BS03,0.137574,0.849218,green,True,False,9.337,25.02,"quality gate: move closer (face is 78px, need 80px); look straight ahead (yaw +36°, limit ±25°)"
+BS03,BS03_0002.jpg,True,0.073431,0.801492,0.728061,BS03,0.073431,0.801492,green,True,False,10.673,25.932,"quality gate: move closer (face is 75px, need 80px)"
+BS03,BS03_0003.jpg,True,0.137242,0.910196,0.772954,BS03,0.137242,0.910196,green,True,False,10.758,26.21,"quality gate: look straight ahead (yaw -37°, limit ±25°)"
+BS03,BS03_0004.jpg,True,0.128673,0.882406,0.753734,BS03,0.128673,0.882406,green,True,False,8.848,23.186,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw -28°, limit ±25°)"
+BS03,BS03_0005.jpg,True,0.253392,0.79824,0.544848,BS03,0.253392,0.79824,green,True,False,12.533,29.239,"quality gate: look straight ahead (pitch -27°, limit ±25°)"
+BS03,BS03_0006.jpg,True,0.191541,0.772682,0.581142,BS03,0.191541,0.772682,green,True,False,8.418,21.717,ok
+BS03,BS03_0007.jpg,True,0.076985,0.833127,0.756142,BS03,0.076985,0.833127,green,True,False,11.88,24.322,quality gate: too dark (brightness 35 < 40)
+BS03,BS03_0008.jpg,True,0.105222,0.821047,0.715825,BS03,0.105222,0.821047,green,True,False,10.035,24.658,"quality gate: too dark (brightness 34 < 40); move closer (face is 77px, need 80px)"
+BS03,BS03_0009.jpg,True,0.243435,0.954152,0.710718,BS03,0.243435,0.954152,green,True,False,8.7,23.047,quality gate: too dark (brightness 28 < 40)
+BS03,BS03_0010.jpg,False,,,,,,,gray,False,False,,11.653,no face detected
+BS03,BS03_0011.jpg,True,0.349609,0.823215,0.473606,BS03,0.349609,0.823215,green,True,False,9.889,24.366,"quality gate: too dark (brightness 33 < 40); move closer (face is 79px, need 80px); look straight ahead (pitch +25°, limit ±25°)"
+BS03,BS03_0012.jpg,True,0.28448,0.900642,0.616162,BS03,0.28448,0.900642,green,True,False,9.266,22.743,"quality gate: look straight ahead (yaw -40°, limit ±25°)"
+BS03,BS03_0013.jpg,True,0.23001,0.856215,0.626205,BS03,0.23001,0.856215,green,True,False,8.951,22.967,"quality gate: move closer (face is 76px, need 80px)"
+BS03,BS03_0014.jpg,True,0.081828,0.847369,0.765541,BS03,0.081828,0.847369,green,True,False,11.969,28.918,"quality gate: move closer (face is 79px, need 80px)"
+BS03,BS03_0016.jpg,True,0.161138,0.86011,0.698972,BS03,0.161138,0.86011,green,True,False,13.106,31.669,ok
+BS03,BS03_0017.jpg,True,0.23679,0.829645,0.592855,BS03,0.23679,0.829645,green,True,False,13.985,32.257,"quality gate: look straight ahead (pitch -35°, limit ±25°)"
+BS03,BS03_0018.jpg,True,0.276162,0.829383,0.553222,BS03,0.276162,0.829383,green,True,False,11.958,35.217,"quality gate: look straight ahead (pitch -30°, limit ±25°)"
+BS03,BS03_0019.jpg,True,0.29329,0.880425,0.587135,BS03,0.29329,0.880425,green,True,False,11.502,28.167,ok
+BS03,BS03_0020.jpg,True,0.18882,0.786599,0.597779,BS03,0.18882,0.786599,green,True,False,15.314,34.814,"quality gate: move closer (face is 77px, need 80px)"
+BS03,BS03_0021.jpg,True,0.143156,0.836973,0.693817,BS03,0.143156,0.836973,green,True,False,31.279,77.338,quality gate: too dark (brightness 39 < 40)
+BS03,BS03_0022.jpg,True,0.116093,0.837312,0.721218,BS03,0.116093,0.837312,green,True,False,11.45,33.452,"quality gate: too dark (brightness 37 < 40); move closer (face is 76px, need 80px)"
+BS03,BS03_0023.jpg,True,0.129401,0.848155,0.718754,BS03,0.129401,0.848155,green,True,False,11.71,25.896,"quality gate: too dark (brightness 36 < 40); move closer (face is 77px, need 80px)"
+BS03,BS03_0024.jpg,True,0.27575,0.975177,0.699427,BS03,0.27575,0.975177,green,True,False,12.696,28.809,"quality gate: too dark (brightness 27 < 40); look straight ahead (pitch +25°, limit ±25°)"
+BS03,BS03_0025.jpg,False,,,,,,,gray,False,False,,12.17,no face detected
+BS03,BS03_0026.jpg,True,0.536863,0.902761,0.365898,BS03,0.536863,0.902761,gray,False,False,9.611,24.674,"quality gate: too dark (brightness 28 < 40); move closer (face is 77px, need 80px); look straight ahead (pitch +28°, limit ±25°); face is partially occluded (mask, sunglasses or hand detected) - the lower face is covered (the nose tip sits at 0.98 of the eye-to-mouth distance, expected 0.49)"
+BS03,BS03_0027.jpg,True,0.30632,0.876278,0.569958,BS03,0.30632,0.876278,green,True,False,10.859,25.63,quality gate: too dark (brightness 30 < 40)
+BS03,BS03_0028.jpg,True,0.214936,0.742308,0.527372,BS03,0.214936,0.742308,green,True,False,9.639,23.694,"quality gate: too dark (brightness 26 < 40); move closer (face is 77px, need 80px)"
+BS03,BS03_0029.jpg,True,0.130899,0.78864,0.657741,BS03,0.130899,0.78864,green,True,False,13.381,27.317,"quality gate: move closer (face is 75px, need 80px)"
+BS03,BS03_0031.jpg,True,0.233529,0.845463,0.611935,BS03,0.233529,0.845463,green,True,False,11.312,26.865,ok
+BS03,BS03_0032.jpg,True,0.224347,0.815377,0.591029,BS03,0.224347,0.815377,green,True,False,11.366,23.982,"quality gate: look straight ahead (yaw -26°, limit ±25°)"
+BS03,BS03_0033.jpg,True,0.157203,0.851359,0.694156,BS03,0.157203,0.851359,green,True,False,11.169,27.415,ok
+BS03,BS03_0034.jpg,True,0.137911,0.795481,0.65757,BS03,0.137911,0.795481,green,True,False,9.577,24.637,"quality gate: too dark (brightness 36 < 40); move closer (face is 75px, need 80px)"
+BS03,BS03_0035.jpg,True,0.222551,0.962971,0.740419,BS03,0.222551,0.962971,green,True,False,11.405,27.503,quality gate: too dark (brightness 29 < 40)
+BS03,BS03_0036.jpg,True,0.169841,0.853535,0.683694,BS03,0.169841,0.853535,green,True,False,10.208,30.834,"quality gate: move closer (face is 77px, need 80px); look straight ahead (yaw +33°, limit ±25°)"
+BS03,BS03_0037.jpg,True,0.071662,0.893174,0.821511,BS03,0.071662,0.893174,green,True,False,15.069,38.151,"quality gate: move closer (face is 77px, need 80px); look straight ahead (yaw +27°, limit ±25°)"
+BS03,BS03_0038.jpg,True,0.090955,0.809505,0.71855,BS03,0.090955,0.809505,green,True,False,26.031,44.126,"quality gate: move closer (face is 74px, need 80px)"
+BS03,BS03_0039.jpg,True,0.080847,0.831076,0.750229,BS03,0.080847,0.831076,green,True,False,12.43,37.613,"quality gate: move closer (face is 71px, need 80px)"
+BS03,BS03_0040.jpg,True,0.0881,0.818244,0.730144,BS03,0.0881,0.818244,green,True,False,30.281,50.01,"quality gate: move closer (face is 71px, need 80px)"
+BS03,BS03_0041.jpg,True,0.065657,0.82247,0.756813,BS03,0.065657,0.82247,green,True,False,18.9,37.752,"quality gate: move closer (face is 75px, need 80px)"
+BS03,BS03_0042.jpg,True,0.213743,0.890455,0.676712,BS03,0.213743,0.890455,green,True,False,21.62,39.799,"quality gate: move closer (face is 75px, need 80px); look straight ahead (yaw -47°, limit ±25°)"
+BS03,BS03_0043.jpg,True,0.265835,0.898841,0.633006,BS03,0.265835,0.898841,green,True,False,12.965,30.312,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw -55°, limit ±25°); face is partially occluded (mask, sunglasses or hand detected) - the lower face is covered (the eye corners span 1.32× the mouth corners, expected 1.21×)"
+BS03,BS03_0044.jpg,True,0.086376,0.81781,0.731434,BS03,0.086376,0.81781,green,True,False,16.532,34.725,"quality gate: move closer (face is 74px, need 80px)"
+BS03,BS03_0046.jpg,False,,,,,,,gray,False,False,,11.834,no face detected
+BS03,BS03_0047.jpg,False,,,,,,,gray,False,False,,13.862,no face detected
+BS03,BS03_0048.jpg,False,,,,,,,gray,False,False,,11.845,no face detected
+BS03,BS03_0049.jpg,True,0.333202,0.795229,0.462027,BS03,0.333202,0.795229,green,True,False,14.28,30.694,"quality gate: look straight ahead (pitch -40°, limit ±25°)"
+BS03,BS03_0050.jpg,True,0.393675,0.802878,0.409203,BS03,0.393675,0.802878,red,False,False,12.198,31.502,"quality gate: look straight ahead (pitch -44°, limit ±25°); face is partially occluded (mask, sunglasses or hand detected) - the lower face is covered (the nose tip sits at 0.15 of the eye-to-mouth distance, expected 0.49)"
+BS03,BS03_0051.jpg,True,0.51739,0.817175,0.299785,BS03,0.51739,0.817175,gray,False,False,12.455,30.662,"quality gate: look straight ahead (pitch -42°, limit ±25°); face is partially occluded (mask, sunglasses or hand detected) - the lower face is covered (the nose tip sits at 0.06 of the eye-to-mouth distance, expected 0.49)"
+BS03,BS03_0052.jpg,True,0.32134,0.804017,0.482677,BS03,0.32134,0.804017,green,True,False,9.246,27.025,"quality gate: move closer (face is 71px, need 80px); look straight ahead (yaw -41°, limit ±25°)"
+BS03,BS03_0053.jpg,True,0.364566,0.843626,0.479061,BS03,0.364566,0.843626,red,False,False,10.441,24.379,"quality gate: look straight ahead (pitch -26°, limit ±25°)"
+BS03,BS03_0054.jpg,True,0.430611,0.815231,0.38462,BS03,0.430611,0.815231,red,False,False,10.268,25.435,"quality gate: move closer (face is 78px, need 80px); look straight ahead (yaw +39°, limit ±25°)"
+BS03,BS03_0055.jpg,True,0.496085,0.8443,0.348215,BS03,0.496085,0.8443,red,False,False,10.476,24.944,"quality gate: move closer (face is 74px, need 80px); look straight ahead (yaw +46°, limit ±25°)"
+BS03,BS03_0056.jpg,False,,,,,,,gray,False,False,,10.374,no face detected
+BS03,BS03_0057.jpg,False,,,,,,,gray,False,False,,10.29,no face detected
+BS03,BS03_0058.jpg,True,0.188327,0.841927,0.653601,BS03,0.188327,0.841927,green,True,False,11.753,27.155,"quality gate: too dark (brightness 36 < 40); look straight ahead (yaw +36°, limit ±25°)"
+BS03,BS03_0059.jpg,True,0.094067,0.854772,0.760705,BS03,0.094067,0.854772,green,True,False,10.372,25.532,"quality gate: move closer (face is 75px, need 80px)"
+BS03,BS03_0061.jpg,True,0.155772,0.910679,0.754906,BS03,0.155772,0.910679,green,True,False,10.551,26.951,"quality gate: move closer (face is 79px, need 80px)"
+BS03,BS03_0062.jpg,True,0.169208,0.900282,0.731074,BS03,0.169208,0.900282,green,True,False,10.159,25.857,"quality gate: move closer (face is 78px, need 80px); look straight ahead (yaw -35°, limit ±25°)"
+BS03,BS03_0063.jpg,True,0.21401,0.906331,0.692322,BS03,0.21401,0.906331,green,True,False,14.355,28.257,"quality gate: move closer (face is 73px, need 80px); look straight ahead (yaw -52°, limit ±25°)"
+BS03,BS03_0064.jpg,True,0.251519,0.938062,0.686543,BS03,0.251519,0.938062,green,True,False,11.341,24.64,"quality gate: move closer (face is 77px, need 80px); look straight ahead (yaw -52°, limit ±25°)"
+BS03,BS03_0065.jpg,True,0.166503,0.856577,0.690074,BS03,0.166503,0.856577,green,True,False,10.597,27.267,"quality gate: move closer (face is 75px, need 80px)"
+BS03,BS03_0066.jpg,True,0.186128,0.879598,0.69347,BS03,0.186128,0.879598,green,True,False,11.163,26.994,"quality gate: move closer (face is 79px, need 80px); look straight ahead (yaw -29°, limit ±25°)"
+BS03,BS03_0067.jpg,True,0.550029,0.824597,0.274568,BS03,0.550029,0.824597,gray,False,False,11.314,26.295,"quality gate: look straight ahead (pitch -47°, limit ±25°)"
+BS03,BS03_0068.jpg,False,,,,,,,gray,False,False,,10.101,no face detected
+BS03,BS03_0069.jpg,False,,,,,,,gray,False,False,,13.275,no face detected
+BS03,BS03_0070.jpg,True,0.296934,0.835328,0.538394,BS03,0.296934,0.835328,green,True,False,10.222,26.454,"quality gate: move closer (face is 73px, need 80px); look straight ahead (yaw +59°, limit ±25°)"
+BS03,BS03_0071.jpg,True,0.121644,0.838315,0.716672,BS03,0.121644,0.838315,green,True,False,10.05,24.892,"quality gate: move closer (face is 76px, need 80px)"
+BS03,BS03_0072.jpg,True,0.113765,0.899351,0.785586,BS03,0.113765,0.899351,green,True,False,11.078,27.445,"quality gate: move closer (face is 77px, need 80px); look straight ahead (yaw -33°, limit ±25°)"
+BS03,BS03_0073.jpg,True,0.074063,0.848051,0.773989,BS03,0.074063,0.848051,green,True,False,10.339,24.551,"quality gate: move closer (face is 74px, need 80px); look straight ahead (yaw -38°, limit ±25°)"
+BS03,BS03_0074.jpg,True,0.189891,0.854273,0.664382,BS03,0.189891,0.854273,green,True,False,11.239,24.806,"quality gate: move closer (face is 75px, need 80px); look straight ahead (yaw -40°, limit ±25°)"
+BS03,BS03_0075.jpg,True,0.082158,0.849047,0.766889,BS03,0.082158,0.849047,green,True,False,8.956,23.873,"quality gate: move closer (face is 76px, need 80px); look straight ahead (yaw -34°, limit ±25°)"
+BS03,BS03_0076.jpg,True,0.331406,0.859349,0.527942,BS03,0.331406,0.859349,green,True,False,12.465,31.256,"quality gate: look straight ahead (yaw +47°, limit ±25°)"
+BS03,BS03_0077.jpg,False,,,,,,,gray,False,False,,14.343,no face detected
+BS03,BS03_0078.jpg,True,0.352011,0.846842,0.49483,BS03,0.352011,0.846842,red,False,False,10.869,26.343,"quality gate: look straight ahead (pitch -25°, limit ±25°)"
+BS03,BS03_0079.jpg,True,0.111975,0.85041,0.738435,BS03,0.111975,0.85041,green,True,False,9.029,24.361,"quality gate: too dark (brightness 40 < 40); move closer (face is 75px, need 80px)"

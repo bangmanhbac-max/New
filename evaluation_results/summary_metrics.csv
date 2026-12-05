@@ -1,0 +1,17 @@
+﻿metric,value,unit,target,status
+Gallery Identities (BS01-03 + DB Patient),4,identities,>= 2,PASS
+Enrollment Images Embedded,14,frames,15 input,OK
+Total Single-Frame Probes,225,probes,225,OK
+Probes Without Detectable Face,10,probes,Excluded from face embed,INFO
+Single-Frame True-Accept Rate (TAR),85.78,%,>= 95% (single),REFERENCE
+5-Frame Aggregated TAR (NFR-01 / NFR-03),97.54,%,>= 95%,PASS
+Multi-Frame Aggregation Benefit,11.76,percentage points,> 0,PASS
+5-Frame False Rejection Rate (FRR),2.46,%,<= 5%,PASS
+Misidentifications (Single & 5-Frame),0,errors,0,PASS
+ONNX Embedding Latency (Mean),11.62,ms,< 500 ms,PASS
+Full Pipeline Latency (Mean),27.36,ms,<= 2000-3000 ms,PASS
+Full Pipeline Latency (Median),26.3,ms,<= 2000-3000 ms,PASS
+Full Pipeline Latency (p95),37.74,ms,<= 2000-3000 ms,PASS
+Single-Frame Decision GREEN,193,probes,-,INFO
+Single-Frame Decision RED,18,probes,-,INFO
+Single-Frame Decision GRAY,14,probes,-,INFO

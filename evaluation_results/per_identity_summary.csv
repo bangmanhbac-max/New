@@ -1,0 +1,4 @@
+﻿identity_id,enroll_images,single_probes,single_accepted,single_tar_pct,agg5_windows,agg5_accepted,agg5_tar_pct,misidentifications,mean_own_d1,mean_impostor_d2
+BS01,5,75,62,82.67,71,66,92.96,0,0.1078,0.2633
+BS02,5,75,74,98.67,71,71,100.0,0,0.1772,0.9217
+BS03,4,75,57,76.0,61,61,100.0,0,0.2141,0.8502

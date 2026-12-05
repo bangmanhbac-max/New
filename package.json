@@ -1,0 +1,21 @@
+{
+	"name": "emr-authentication",
+	"private": true,
+	"version": "0.1.0",
+	"workspaces": [
+		"frontend",
+		"backend"
+	],
+	"scripts": {
+		"dev": "bun --filter '*' dev",
+		"dev:fe": "bun --filter frontend dev",
+		"dev:be": "bun --filter backend dev",
+		"dev:streamlit": "cd streamlit_app && source .venv/bin/activate && uv run streamlit run app.py",
+		"dev:all": "bun run dev:be & bun run dev:fe & bun run dev:streamlit",
+		"build": "bun --filter '*' build",
+		"lint": "bun --filter '*' lint",
+		"type-check": "bun --filter '*' type-check",
+		"check": "bun --filter '*' lint && bun --filter '*' type-check",
+		"check:fix": "bun --filter '*' lint:fix && bun --filter '*' type-check"
+	}
+}

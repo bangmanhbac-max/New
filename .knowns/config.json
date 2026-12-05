@@ -1,0 +1,75 @@
+{
+  "name": "EMR-authentication",
+  "id": "EMR-authentication",
+  "createdAt": "2026-10-15T08:44:07.451894Z",
+  "settings": {
+    "defaultPriority": "medium",
+    "taskLifecycle": {
+      "excludeDoneFromDefaultRetrieval": true,
+      "autoArchive": true,
+      "archiveAfter": "30d",
+      "purgeAfter": null
+    },
+    "gitTrackingMode": "git-tracked",
+    "gitTracking": {
+      "tasks": true,
+      "docs": true,
+      "templates": true,
+      "memories": true,
+      "decisions": true
+    },
+    "statuses": [
+      "todo",
+      "in-progress",
+      "in-review",
+      "done",
+      "blocked",
+      "on-hold",
+      "urgent"
+    ],
+    "statusColors": {
+      "blocked": "red",
+      "done": "green",
+      "in-progress": "blue",
+      "in-review": "purple",
+      "on-hold": "yellow",
+      "todo": "gray",
+      "urgent": "orange"
+    },
+    "visibleColumns": [
+      "todo",
+      "in-progress",
+      "blocked",
+      "done",
+      "in-review"
+    ],
+    "platforms": [
+      "claude-code",
+      "agents"
+    ],
+    "lsp": {
+      "enabled": true,
+      "languages": {
+        "javascript": {
+          "enabled": true
+        },
+        "json": {
+          "enabled": true
+        },
+        "markdown": {
+          "enabled": true
+        },
+        "scss": {
+          "enabled": true
+        },
+        "typescript": {
+          "enabled": true
+        },
+        "typescriptreact": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "schemaVersion": 1
+}

@@ -1,0 +1,49 @@
+# Streamlit must stay on 1.60.x. Streamlit >= 1.61 declares
+# "protobuf>=5.26.1,<8", but mediapipe 0.10.21 (the only release with an
+# x86_64 macOS wheel) declares "protobuf<5" -- the two are mutually
+# unsatisfiable. And mediapipe >= 0.10.22 has no macOS x86_64 wheel at all
+# (the next release jumps to 0.10.30, which is arm64-only on macOS).
+# So mediapipe pins protobuf<5, which in turn caps streamlit at 1.60.x.
+#
+# The starlette pin below is the OTHER half of the same bug. Streamlit
+# 1.60's gzip middleware
+# (streamlit/web/server/starlette/starlette_gzip_middleware.py) subclasses
+# Starlette's GZipResponder and swallows the "http.response.start" ASGI
+# message. Starlette >= 1.5.0 added a branch that forwards
+# "http.response.body" directly for excluded content types (image/png,
+# font/woff2, ...) assuming the start was already forwarded -- so the body
+# arrives without its start and uvicorn raises:
+#   RuntimeError: Expected ASGI message 'http.response.start',
+#                  but got 'http.response.body'.
+# Every favicon / KaTeX font request hits this, so the exception fires
+# nonstop and the Streamlit frontend bundle never finishes loading -- the
+# WebRTC component never mounts and the camera never appears.
+# Starlette < 1.5.0 has no such branch, so the start is forwarded correctly.
+# (Streamlit 1.66 fixes this by no longer subclassing Starlette's responder,
+# but 1.66 is unreachable here because of the protobuf conflict above.)
+streamlit>=1.60.0,<1.61
+starlette>=0.46,<1.5
+# mediapipe 0.10.21 needs protobuf<5; see the note above.
+protobuf>=4.25.3,<5
+streamlit-webrtc>=0.47
+onnxruntime>=1.18
+# mediapipe pins numpy<2 (it ships the compiled MediaPipe graphs against the
+# NumPy 1.x ABI). The Face Landmarker replaces the previous OpenCV/YuNet
+# detector and provides the 478 landmarks, the head-pose transformation
+# matrix and the eye contours that the quality gate, the off-angle gate and
+# the occlusion heuristic all need.
+mediapipe>=0.10.21
+numpy>=1.26,<2
+Pillow>=10
+av>=10
+requests>=2.31
+# tornado is required by streamlit-webrtc's eventloop module but is not
+# declared as a dependency by the 0.79.x package metadata.
+tornado>=6.2
+# pyarrow is required by Streamlit's custom-component machinery (the
+# webrtc_streamer component). Streamlit only constrains it to
+# `>=10.0.1,<27`, so a fresh resolve picks 26.x, whose wheels are built
+# against the NumPy 2.0 C ABI and fail to import against our numpy<2 pin:
+#   ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+# pyarrow 20.x is the newest release that still ships NumPy 1.x-ABI wheels.
+pyarrow>=10.0.1,<21

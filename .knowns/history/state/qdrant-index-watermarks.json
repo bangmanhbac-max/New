@@ -1,0 +1,83 @@
+{
+  "doc:doc-068f228bfa66f28121daa4463a099401": {
+    "entityType": "doc",
+    "entityId": "doc-068f228bfa66f28121daa4463a099401",
+    "canonicalHash": "e1f235658c432af7453a4f92d6399191234fb8e515e615b27596d3ecd20f9dd5",
+    "revision": 1,
+    "path": "docs/patient-web-spec.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "doc:doc-5ff7773107a73330b1a031ea09c9b304": {
+    "entityType": "doc",
+    "entityId": "doc-5ff7773107a73330b1a031ea09c9b304",
+    "canonicalHash": "962c8737db4ecf40df2196da21de44c5b9c73684ca10d56d8e9880d8091e985b",
+    "revision": 2,
+    "path": "docs/liveness-minifasnet-design.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "doc:doc-6c8f24bf6cc6b6941338711bc1d5c7af": {
+    "entityType": "doc",
+    "entityId": "doc-6c8f24bf6cc6b6941338711bc1d5c7af",
+    "canonicalHash": "020b1314a115ee8beed6bf33715f0f5966a35c5e76734335747671ac671eb28a",
+    "revision": 2,
+    "path": "docs/liveness-minifasnet-plan.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "doc:doc-925d74ea4f8573a1c1602af2e165f66c": {
+    "entityType": "doc",
+    "entityId": "doc-925d74ea4f8573a1c1602af2e165f66c",
+    "canonicalHash": "0da03e3a48a3a4e166c92389823042493e056406510cbb69d0b7369f2fa95914",
+    "revision": 1,
+    "path": "docs/faceid-style-auto-capture-for-patient-enrollment.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "task:EA-0RESZT": {
+    "entityType": "task",
+    "entityId": "EA-0RESZT",
+    "canonicalHash": "5595c0a7723b9db8583437b07a92d63472220e58b881911208b119b6e55d0dd0",
+    "revision": 3,
+    "path": "tasks/EA-0RESZT.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "task:EA-0XD29Z": {
+    "entityType": "task",
+    "entityId": "EA-0XD29Z",
+    "canonicalHash": "9796ef93a214185c9bcad9f376dada9214c01fe6845fdc08a15b913cc0ed77d1",
+    "revision": 11,
+    "path": "tasks/EA-0XD29Z.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "task:EA-BQ5E0B": {
+    "entityType": "task",
+    "entityId": "EA-BQ5E0B",
+    "canonicalHash": "c9e9b74c474c53d6ec11ff44b39741fb629c7f2a9406f9553de551542f93b23a",
+    "revision": 4,
+    "path": "tasks/EA-BQ5E0B.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "task:EA-C5QXS2": {
+    "entityType": "task",
+    "entityId": "EA-C5QXS2",
+    "canonicalHash": "b7c24740a6cc10db7b4050bc86889841c47498545a03e78f3996f5d97474ffa4",
+    "revision": 12,
+    "path": "tasks/EA-C5QXS2.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  },
+  "task:EA-CW0DK7": {
+    "entityType": "task",
+    "entityId": "EA-CW0DK7",
+    "canonicalHash": "f4ec9d05cba2688060e3eb57514e9044568103f3e9ad3d780a9de65dfb645dd7",
+    "revision": 4,
+    "path": "tasks/EA-CW0DK7.md",
+    "indexedAt": "0001-01-01T00:00:00Z",
+    "stale": true
+  }
+}

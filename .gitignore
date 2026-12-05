@@ -1,0 +1,17 @@
+dist/
+node_modules/
+.cursor/
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+~$*
+.env
+backend/.env
+frontend/.bun/
+
+# Streamlit app
+streamlit_app/.venv/
+streamlit_app/__pycache__/
+streamlit_app/**/__pycache__/
+streamlit_app/.streamlit/secrets.toml
