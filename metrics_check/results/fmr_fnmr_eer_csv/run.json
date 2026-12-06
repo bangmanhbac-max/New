@@ -1,0 +1,31 @@
+{
+  "mode": "stored_scores",
+  "input_type": "csv",
+  "source_hashes": {
+    "probe_results_single_frame.csv": "2b72290870214be35181b87f31d067b3ccd9f798d3834e52fd30ebe712b9f70a",
+    "probe_results_5frame_aggregated.csv": "dbd817b738362231bb684aba8ca1c9303fba5cdb2df717a43728cb571b955e48"
+  },
+  "tau": 0.35,
+  "modes": [
+    "single",
+    "aggregated"
+  ],
+  "source_revision": "unspecified",
+  "runner_sha256": "f7a453823eab8838122700b3d2a204a28183b7e94f6192ddfcef621da602ffb6",
+  "protocol": "nearest genuine vs nearest other-identity distance per saved probe/window",
+  "acceptance_rule": "distance <= tau; sweep every distinct stored score",
+  "eer_method": "mean FMR/FNMR at discrete ROC point minimizing absolute difference",
+  "not_measured": [
+    "all probe-template pair rates",
+    "margin/liveness decisions",
+    "end-to-end identification",
+    "EMR linking"
+  ],
+  "caution": "Existing evidence reanalysis; no model/camera rerun; aggregated windows may overlap",
+  "created_utc": "2026-12-05T19:33:09.010073+00:00",
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "evaluator_sha256": "5f7247c12228e9cb4aa56cf18b769502709580b8bbfec206c60414c81896adbc",
+  "definitions": "See PATIENT_METRICS_VI.md; blank value is NOT zero"
+}

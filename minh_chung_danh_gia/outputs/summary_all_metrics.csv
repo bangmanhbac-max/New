@@ -1,0 +1,14 @@
+﻿Chỉ số (Metric),Tập VALID,Tập TEST (Độc lập),Mục tiêu,Trạng thái
+1:1 Pairwise FMR (@tau=0.35),0.00%,0.00% (n=2460 cặp),<= 1.0%,PASS
+1:1 Pairwise FNMR (@tau=0.35),17.73%,16.67% (n=630 cặp),Càng thấp càng tốt,MEASURED
+1:1 Pairwise EER,0.00% (tau=0.666),0.80% (tau=0.750),<= 5.0%,PASS
+1:1 ROC AUC,0.9998,0.9932,>= 0.95,PASS
+1:N Single-frame TAR (Known),88.89%,87.41% (n=135),Tham chiếu,MEASURED
+1:N 5-frame Aggregated TAR,100.00%,100.00% (n=114 cửa sổ),>= 95.0% (NFR-01),PASS
+1:N Misidentifications (Wrong-ID),0,0 ca,0 (NFR-02),PASS
+1:N Unknown FPIR (3 người lạ),0.00%,0.00% (n=80),0% / <= 1%,PASS
+1:N Unknown Rejection Rate,100.00%,100.00%,>= 95.0%,PASS
+Anti-Spoofing 2D (In + Màn hình),70.00%,75.00% (9/12),>= 90.0% (NFR-09),FAIL
+Anti-Spoofing Toàn tập iBeta L1 (gồm 3D),43.75%,66.67% (12/18),>= 90.0%,NOTE (3D mask)
+Liveness Người thật Pass (1 - BPCER),100.00%,98.99% (n=99),>= 95.0%,PASS
+Độ trễ trung bình toàn Pipeline / frame,-,63.58 ms (p95=85.09 ms),< 500 ms (NFR-06),PASS

@@ -1,0 +1,17 @@
+{
+  "HUONG_DAN_FMR_FNMR_EER.md": "4a5c6d20d9b1df7a8dfa7fe44d851943e49e1f6f45e0c1cb3158431d813d8734",
+  "INSTALL_VI.txt": "b6b34108b19360a8359963295aaba707ef49feeb3e02e1ed647844f51bc13f69",
+  "PATIENT_METRICS_VI.md": "c8a7ee590e654cd589fdb793a6e9eea86079d0839981199f521d24e310f77a65",
+  "RUN_FMR_FNMR_EER.ps1": "383c47b79b11765f18db688adbcf4930e6dde2c3e307b1cad805fd3c733cbbed",
+  "VALIDATION.txt": "4d45879fdcba4244b252bdd7c337e18a8eac178895bb1eafaff1398abac023e7",
+  "backend/src/routes/staff_scan.routes.ts": "9e4528b1026e43370a1448621364677822568ce2e3e2ac31f2ca4f21af23d5bf",
+  "evaluation_results/reconciled_patient_metrics/discrepancies.csv": "65b219053edfcb9bba86f3938696f5479190247e60df8b4117a72ab4ba154626",
+  "evaluation_results/reconciled_patient_metrics/metrics.csv": "364f8ad95844eb18f91596fcf78bc849b164b801cb34d33e69825ee5f4960d6e",
+  "evaluation_results/reconciled_patient_metrics/run.json": "7a691958bf5bd5bcb8ca827597ca6eefaa6b89d6e81dd4ef2fb670e7aa0dce2c",
+  "streamlit_app/evaluation/patient_live.py": "fee6d93b1268447ca179c3f793b58c1c4e3d4567b0d25553ab764d0ea2bff757",
+  "streamlit_app/evaluation/patient_metrics.py": "5f7247c12228e9cb4aa56cf18b769502709580b8bbfec206c60414c81896adbc",
+  "streamlit_app/evaluation/stored_scores.py": "f7a453823eab8838122700b3d2a204a28183b7e94f6192ddfcef621da602ffb6",
+  "streamlit_app/evaluation/test_patient_metrics.py": "63607a7a6c50c723bcb266844e22f74d36724cf400735b4c7e05df6a1421de29",
+  "streamlit_app/evaluation/test_scan_timing.mjs": "44b5c520e760332f133299693d292786bf9c7f806b52aa8d78d454c4d0a5e6a5",
+  "streamlit_app/evaluation/test_stored_scores.py": "875f0c2a1549deaf99ce517a516f7f52683cb5d4e44cda68f7fedb345034282e"
+}

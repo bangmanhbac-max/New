@@ -1,0 +1,5 @@
+true_grp,BS01,BS02,BS03,REJECTED (RED/GRAY)
+BS01,45,0,0,0
+BS02,0,44,0,1
+BS03,0,0,29,16
+Unknown (3 người lạ),0,0,0,80

@@ -1,0 +1,13 @@
+split,label,samples,rejected,mean_live,reject_rate_%
+test,cylinder,3,0,0.9739094773928324,0.0
+test,mask3d,3,0,0.9961546460787455,0.0
+test,mobile_replay,3,3,0.029195900385578472,100.0
+test,on_actor,3,3,0.15930992364883423,100.0
+test,pc_replay,3,3,,100.0
+test,print_cut,3,3,0.058079938093821205,100.0
+valid,cylinder,3,3,0.3900862733523051,100.0
+valid,mask3d,3,0,0.9439367453257242,0.0
+valid,mobile_replay,1,1,,100.0
+valid,on_actor,3,0,0.9146896004676819,0.0
+valid,pc_replay,3,3,0.006722934078425169,100.0
+valid,print_cut,3,0,0.6792540550231934,0.0

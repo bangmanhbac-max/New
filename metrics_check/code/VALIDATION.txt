@@ -1,0 +1,11 @@
+V2 validation: 2026-12-06 Asia/Bangkok.
+- PASS: 30 Python unit/contract tests (21 existing + 9 stored-score tests).
+- PASS: actual uploaded XLSX analyzed for both single-frame and aggregated sheets.
+- PASS: detailed CSV and XLSX metrics and threshold sweep rows identical before gap-display roundoff change. This change only reports absolute EER gap below 1e-10 percentage points as zero.
+- PASS: scan TypeScript handler boundary test with deterministic clock and mocked dependencies (5 paths).
+- Python scripts compiled successfully; Windows PowerShell launcher reviewed, not executed in this Linux environment.
+- No real model/camera/API run performed. Stored-score command reanalyzes existing evidence only.
+- Single selected-score FMR 68/215; FNMR 11/215; EER 39/215 at tau=0.249738.
+- Aggregated selected-score FMR 71/203; FNMR 0/203; EER 10/203 at tau=0.201266.
+- Source repository version: b39405cb0b4f8be54488a45e141d7896aedb1a6a.
+- GitHub repository was not modified. No token, image dataset, DB or patient record contents included.

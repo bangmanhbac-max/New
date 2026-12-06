@@ -1,0 +1,26 @@
+{
+  "mode": "images",
+  "config": {
+    "t_match": 0.35,
+    "t_reject": 0.5,
+    "margin": 0.1,
+    "frame_window": 5,
+    "fas_live_threshold": 0.5,
+    "fas_vote_frames": 5
+  },
+  "gallery_source": "dataset",
+  "gallery_identities": 0,
+  "gallery_templates": 0,
+  "model_load_ms": 5580.103899999813,
+  "enroll_min": 5,
+  "source_revision": "unspecified",
+  "matching_policy": "backend template-level d1/d2; strict quality",
+  "db_sha256": null,
+  "model_hashes": {},
+  "created_utc": "2026-12-05T19:33:57.789075+00:00",
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "evaluator_sha256": "5f7247c12228e9cb4aa56cf18b769502709580b8bbfec206c60414c81896adbc",
+  "definitions": "See PATIENT_METRICS_VI.md; blank value is NOT zero"
+}

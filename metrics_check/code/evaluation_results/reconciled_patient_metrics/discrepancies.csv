@@ -1,0 +1,5 @@
+﻿source,metric,previous_value,recomputed_value,within_rounding
+summary_metrics.csv,legacy_embedding_mean,11.62,11.617041860465115,True
+summary_metrics.csv,legacy_offline_image_mean,27.36,27.35812888888889,True
+SO_LIEU_DU_AN.md,legacy_embedding_mean,30.2,11.617041860465115,False
+SO_LIEU_DU_AN.md,legacy_offline_image_mean,47.2,27.35812888888889,False
